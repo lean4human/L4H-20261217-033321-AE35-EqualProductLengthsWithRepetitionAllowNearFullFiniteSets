@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-033321-AE35-EqualProductLengthsWithRepetitionAllowNearFullFiniteSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b84fd41d0b004ed4f1a83b5606af76056ccf8082b3729c38b6cda08ea17d5527",
+      "source": {
+        "revision": "a40571eeaea6845d121bb30b603edb854bfa67fb",
+        "path": "README.md",
+        "sha256": "f00b4a29ce32fa550cc936a7e4e6afdca98a87cd7325f722c785b4fe6ab01072",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős Problems no. 786, second question in the main text and the note allowing repeated factors. See also Terence Tao, post 4061, 2 February 2026.",
+        "prior_credit": "Erdős reports an unpublished argument by Imre Z. Ruzsa giving an absolute finite loss. Erdős, Ruzsa, and Sárközy give the uniform level-set theorem in 1973 that yields a written disproof for the repetition-allowed finite question. Tao later reports a sharp bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$ and all sufficiently large natural numbers $N$, does there exist a set $A\\subseteq\\{1,\\ldots,N\\}$ with $|A|\\ge(1-\\varepsilon)N$ such that equal nonempty products of elements of $A$ always have the same number of factors, with repetitions allowed?",
+          "title": "Erdős Problem 786 (ii) on near-full finite sets with equal factor counts and repetitions allowed",
+          "value": "Fixes the finite interval, the eventual size condition and the repetition convention used to test the original existence claim in Lean."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$ 和所有充分大的自然数 $N$，是否都存在集合 $A\\subseteq\\{1,\\ldots,N\\}$，使得 $|A|\\ge(1-\\varepsilon)N$，且由 $A$ 中元素构成的任意两个非空乘积，只要乘积相等，因子个数就相同？每个乘积中都允许重复选取因子。",
+          "title": "埃尔德什第 786 题第二问：允许重复因子的等积等长集合能否占据有限区间的近乎全部",
+          "value": "明确区间端点、对所有充分大截点的基数要求和因子重复规则，使 Lean 能检验原来的存在性问题。"
+        }
+      }
+    }
+  }
 }
